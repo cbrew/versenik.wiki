@@ -1,0 +1,1 @@
+Welcome to the versenik wiki! This is a holiday time project for Botnik CEO Jamie and his Dad Chris. Our goal is to make a tool that lets writers find words that are similar in sound, meaning or a mixture of both.
